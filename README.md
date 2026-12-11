@@ -1,5 +1,7 @@
 # Monitoolring — Backend
 
+> Para consultar a versão atual do projeto, use o [monorepo Monitoolring](https://github.com/iagokoch/horangotango), que reúne a API, o frontend e a documentação da equipe.
+
 Backend do projeto Monitoolring: Java 21, Spring Boot 3, Maven.
 
 > A branch `master` é protegida e não recebe commits diretos. Todo o desenvolvimento parte da branch `inicializacao-projeto` (ou de branches derivadas dela), integrado via Pull Request.
